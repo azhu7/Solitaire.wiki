@@ -1,4 +1,4 @@
-**Welcome to the Solitaire wiki!**
+## **Welcome to the Solitaire wiki!**
 
 
 See _Change Log_ for version updates.  
