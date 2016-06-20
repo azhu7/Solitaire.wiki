@@ -2,8 +2,8 @@ Final Goal: Solitaire GUI
 * GUI
 * Solitaire Logic in Command Line
   * Game AI Wizard thingy
-    * Track if you have possible moves. If not, then informs you.
-    * Suggest move
+    * IDEA: Track if you have possible moves. If not, then informs you.
+    * IDEA: Suggest move
   * Card
   * Deck
     * TODO: Change deck implementation
