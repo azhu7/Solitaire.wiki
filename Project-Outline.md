@@ -11,6 +11,7 @@ Final Goal: Solitaire GUI
   * Board
     * TODO: Test case for board print method
     * TODO: Verify use cases work correctly...easiest to do with print_board
+    * TODO: Move cards from foundation back to cols
     * FIXME: Move multiple cards from one col to other!!!!!!!
     * FIXME: Automatically flip pile to col when col is empty and pile is not empty
     * IDEA: Maybe add a timer to game?
