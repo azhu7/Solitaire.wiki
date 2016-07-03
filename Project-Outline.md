@@ -19,8 +19,8 @@ Final Goal: Solitaire GUI
   * Card from queue to foundation
   * Multiple cards from column to column
   * Card from column to foundation
-  * Flip pile card
   * Get next three cards
+  * Reset deck
 * Notes
   * Board layout:
   * Tableau (Columns and Piles)
