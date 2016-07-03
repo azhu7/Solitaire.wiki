@@ -1,3 +1,5 @@
+7-2-2016 -- (v1.6) Implemented ability to move multiple cards at once. Added BidiMaps for simpler Rank and Suit conversions.
+
 6-23-2016 -- (v1.4) Add exception throwing and catching between Driver and Board use case functions.
 
 6-21-2016 -- Added basic framework for Driver class to make it easier to debug use cases.
