@@ -10,6 +10,7 @@ Final Goal: Solitaire GUI
   * Board
     * TODO: Verify use cases work correctly...easiest to do with print_board
     * IDEA: Maybe add a timer to game?
+    * IDEA: Add testing functionality for feeding in Stack of commands and having the game start at that point...SAVE GAME?
   * Driver
     * TODO: Implement game initialize
     * TODO: Implement game logic
