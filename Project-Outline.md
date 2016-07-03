@@ -6,12 +6,9 @@ Final Goal: Solitaire GUI
     * IDEA: Suggest move
   * Card
   * Deck
-    * TODO: Change deck implementation so that dealt list is the card_queue
+    * FIXME: Show previous cards one card_queue is exhausted
   * Board
     * TODO: Verify use cases work correctly...easiest to do with print_board
-    * FIXME: Fix deck dealing into card_queue. Or just remove card_queue 
-    * FIXME: Move multiple cards from one col to other!!!!!!!
-    * FIXME: Automatically flip pile to col when col is empty and pile is not empty
     * IDEA: Maybe add a timer to game?
   * Driver
     * TODO: Implement game initialize
@@ -20,10 +17,10 @@ Final Goal: Solitaire GUI
 * Use Cases
   * Card from queue to column
   * Card from queue to foundation
-  * Card from column to column
-  * TODO: Multiple cards from column to column
+  * Multiple cards from column to column
   * Card from column to foundation
   * Flip pile card
+  * Get next three cards
 * Notes
   * Board layout:
   * Tableau (Columns and Piles)
