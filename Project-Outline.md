@@ -6,9 +6,7 @@ Final Goal: Solitaire GUI
     * IDEA: Suggest move
   * Card
   * Deck
-    * FIXME: Show previous cards one card_queue is exhausted
   * Board
-    * TODO: Verify use cases work correctly...easiest to do with print_board
     * IDEA: Maybe add a timer to game?
     * IDEA: Add testing functionality for feeding in Stack of commands and having the game start at that point...SAVE GAME?
   * Driver
